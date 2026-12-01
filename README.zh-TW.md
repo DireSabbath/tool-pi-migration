@@ -1,11 +1,6 @@
-# Pi Migration Bundle
+> [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Español](README.es.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [日本語](README.ja.md) | [Português](README.pt.md) | [한국어](README.ko.md) | [العربية](README.ar.md) | [Русский](README.ru.md) | [Italiano](README.it.md)
 
-Pi 工作環境的加密遷移包。
+# pi-migration
 
-**狀態:** 可用
-
-完整說明見 [README.md](README.md)。
-
----
-
-> [English](README.en.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Español](README.es.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [日本語](README.ja.md) | [Português](README.pt.md) | [한국어](README.ko.md) | [العربية](README.ar.md) | [Русский](README.ru.md) | [Italiano](README.it.md)
+用於 Pi 工作環境遷移的加密傳輸（AES-256-CBC + PBKDF2）。
+資產只有密文，金鑰透過帶外方式傳遞。
